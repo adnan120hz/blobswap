@@ -1,5 +1,5 @@
 **blobswap**<br>
-iOS 17.0–27.3 sandbox escape!
+iOS 17.0–27.3 
 
 **credits**<br>
 [roooot](https://github.com/rooootdev) - main dev<br>
